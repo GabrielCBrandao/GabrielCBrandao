@@ -28,10 +28,15 @@ Tenho como objetivo criar experiências digitais de qualidade, com código limpo
 </a>
 <br>
 <br>
+<div>
+<h1>Estatísticas</h1>
 
 
 
 ![](https://github-readme-stats.vercel.app/api?username=gabrielcbrandao&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielcbrandao&langs_count=8)
+
+</div>
 
 
 
